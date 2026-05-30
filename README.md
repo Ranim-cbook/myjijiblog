@@ -32,7 +32,7 @@ MyJiJiBlog is a responsive personal blog where readers can browse articles by ca
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/myjijiblog.git
+git clone https://github.com/Ranim-cbook/myjijiblog.git
 cd myjijiblog
 
 # 2. Install dependencies
